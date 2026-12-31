@@ -1,0 +1,8 @@
+kernel
+limine-bios-cd.bin
+limine-bios.sys
+kernel.o
+linker.ld
+qemu.log
+RexOSX.iso
+.DS_Store
